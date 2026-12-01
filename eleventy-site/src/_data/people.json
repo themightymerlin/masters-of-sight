@@ -7492,7 +7492,10 @@
     ],
     "name": "Frank Ockenfels 3",
     "added": "2026-11-30",
-    "discipline": "Photographer",
+    "discipline": [
+      "Photographer",
+      "Director"
+    ],
     "style": "Portrait / Mixed Media",
     "born": "1960",
     "nationality": "American",
@@ -7545,10 +7548,15 @@
       {
         "type": "image",
         "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796065720/dxthm1000.49.overview..jpg_ao0qwd.webp"
+      },
+      {
+        "type": "video",
+        "youtubeId": "RNZ7-YlDZQs",
+        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796157220/Screenshot_2026-12-01_at_3.30.07_PM_n7hdwj.png"
       }
     ],
     "url": "https://fwo3.com",
-    "bio": "Frank Ockenfels 3 broke through in 1988, when a quarter-page Tracy Chapman portrait for Rolling Stone ran as a double-page spread, and he has since shot more than 200 album covers and the key art for Breaking Bad, Mad Men and The Bear. He buys unfamiliar cameras on the road, tests them in a hotel room and rarely uses them twice, and he admits he can't work Photoshop properly, so the strangeness gets made in the room instead of fixed afterward. Back in the studio he paints, draws and collages onto his prints, and onto skateboards, newspapers and scrap metal when paper won't do. He distrusts polish (\"Perfect is boring\"), and his journals, which began as lighting notes beside Polaroids, grew into Volume 3. In 2025 an Abrams book gathered sixteen Bowie sessions made between 1991 and 2006.",
+    "bio": "Frank Ockenfels 3 broke through in 1988, when a quarter-page Tracy Chapman portrait for Rolling Stone ran as a double-page spread, and he has since shot more than 200 album covers and the key art for Breaking Bad, Mad Men and The Bear. He is also a director, carrying that same hand-made strangeness into motion: campaign films for Mad Men and The Bear, and on-air spots for The CW's All American. He buys unfamiliar cameras on the road, tests them in a hotel room and rarely uses them twice, and he admits he can't work Photoshop properly, so the strangeness gets made in the room instead of fixed afterward. Back in the studio he paints, draws and collages onto his prints, and onto skateboards, newspapers and scrap metal when paper won't do, and he distrusts polish (\"Perfect is boring\"). His journals, which began as lighting notes beside Polaroids, grew into Volume 3, and in 2025 an Abrams book gathered sixteen Bowie sessions made between 1991 and 2006.",
     "traits": [
       "Paint, pen and collage worked directly onto the print.",
       "Optical quirks from unconventional cameras and lenses in place of digital sharpness.",
@@ -7566,8 +7574,8 @@
         "desc": "The October 1993 band shoot supplied the cropped Cobain frame Spin ran as its cover after his death."
       },
       {
-        "title": "George Clooney (2005)",
-        "desc": "A collage of portraits of the actor at different focal points, shown in his Introspection exhibition."
+        "title": "The Bear, Season 2 campaign (2023)",
+        "desc": "He directed the motion for the FX series' second-season campaign, which aired during the 2023 Oscar broadcast."
       },
       {
         "title": "Volume 3 (2019)",
