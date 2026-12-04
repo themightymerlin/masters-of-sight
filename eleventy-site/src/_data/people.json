@@ -2688,6 +2688,120 @@
     ]
   },
   {
+    "id": "robert-eggers",
+    "related": [
+      "guillermo-del-toro",
+      "dan-laustsen",
+      "stanley-kubrick"
+    ],
+    "name": "Robert Eggers",
+    "added": "2026-12-04",
+    "discipline": "Director",
+    "style": "Folkloric / Tactile",
+    "born": "1983",
+    "nationality": "American",
+    "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417472/Nosferatu_vrkuwj.jpg",
+    "galleryMedia": [
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417473/The_Northman-2_h2veri.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417465/The_Witch-2_ogtkhe.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417469/The_Lighthouse_q3kni3.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417467/Nosferatu-2_st8h3q.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417470/The_Witch_omda73.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417474/The_Northman_wd8t48.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417466/Nosferatu-3_jth1gc.jpg",
+        "caption": ""
+      },
+      {
+        "type": "video",
+        "youtubeId": "Hyag7lR8CPA",
+        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796418200/Screenshot_2026-12-04_at_4.03.11_PM_ifwurs.png",
+        "caption": ""
+      }
+    ],
+    "url": "https://robert-eggers.squarespace.com/",
+    "bio": "Robert Eggers builds period horror the way a restorer rebuilds a ruin, from primary sources up: the dialogue of The Witch is assembled from 17th-century diaries and trial records, and the candles, wool and mud in his frames are there because they would have been. He came to directing from theater and production design, so his sets are made to be lived in and his compositions have the hard geometry of a woodcut. Working with cinematographer Jarin Blaschke, he shoots by firelight, lamp glow and overcast sky, then pushes the image into stark black and white and a near-square 1.19:1 frame for The Lighthouse. Folklore is never window dressing for him, with Norse saga in The Northman and Gothic vampire myth in Nosferatu treated as something the characters actually believe. The fear lands because they believe it, not because the camera startles.",
+    "traits": [
+      "Natural and practical light only: candle, lantern, overcast sky.",
+      "Drained, near-monochrome palettes, pushed to pure black and white in The Lighthouse.",
+      "Locked, deliberate frames that stage a scene like a woodcut or an old master painting.",
+      "Mud, wool, tallow and weathered timber, with production design built to be touched.",
+      "Animals and landscape as omens, from the goat to the gull, the raven and the rat."
+    ],
+    "works": [
+      {
+        "title": "The Witch (2015)",
+        "desc": "A 1630s New England family frays at the edge of a forest, speaking dialogue assembled from period diaries and witch trial records.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/the-witch-2016"
+          }
+        ]
+      },
+      {
+        "title": "The Lighthouse (2019)",
+        "desc": "Two keepers come apart on a rock off New England, shot in black and white on 35mm in a nearly square 1.19:1 frame.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/the-lighthouse-2019"
+          }
+        ]
+      },
+      {
+        "title": "The Northman (2022)",
+        "desc": "A Viking prince's revenge, built from Icelandic saga and shot in fog and mud, ending in a sword duel at the edge of an erupting volcano.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/the-northman"
+          }
+        ]
+      },
+      {
+        "title": "Nosferatu (2024)",
+        "desc": "The 1922 vampire story retold in candlelit interiors, with Count Orlok built from Transylvanian folklore and kept mostly in shadow until late.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/nosferatu-2023"
+          }
+        ]
+      }
+    ],
+    "alsoWorkedOn": [
+      "Brothers (2015)",
+      "The Tell-Tale Heart (2008)",
+      "Hansel & Gretel (2007)"
+    ]
+  },
+  {
     "id": "william-eggleston",
     "related": [
       "martin-parr",
