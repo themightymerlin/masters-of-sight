@@ -2226,13 +2226,36 @@
     "born": "2011",
     "nationality": "American",
     "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522556/EZJ4TLC8_plxpo8.jpg",
-    "galleryImages": [
-      "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522564/189BRMU1_ls3cmd.jpg",
-      "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522567/7G78OWG5_s23vvf.jpg",
-      "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522558/W5PN67PP_hvuj0q.jpg",
-      "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1790192806/FZBBL9IC_sizyyf.jpg",
-      "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1790192849/OCTK5UBX_ujcpbl.jpg",
-      "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1790192865/2YDLK205_ocyj2u.jpg"
+    "galleryMedia": [
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522564/189BRMU1_ls3cmd.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522567/7G78OWG5_s23vvf.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522558/W5PN67PP_hvuj0q.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1790192806/FZBBL9IC_sizyyf.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1790192849/OCTK5UBX_ujcpbl.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1790192865/2YDLK205_ocyj2u.jpg"
+      },
+      {
+        "type": "video",
+        "youtubeId": "wxN1T1uxQ2g",
+        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1783522536/Screenshot_2026-07-08_at_10.54.51_w6peup.png"
+      }
     ],
     "url": "https://en.wikipedia.org/wiki/Daniels_(directors)",
     "bio": "Swiss Army Man asked an audience to fall in love with a flatulent corpse and somehow succeeded. Everything Everywhere All at Once took that same conviction, that the sillier the premise the harder it has to work for its feelings, and used it to build one of the most structurally ambitious films in recent memory, then made it about a mother and daughter arguing in a laundromat. Two features in and they had already rewritten what audiences would accept as serious cinema, provided the seriousness was smuggled in through the absurd.",
@@ -2270,7 +2293,7 @@
         "links": [
           {
             "type": "watch",
-            "url": "https://www.youtube.com/watch?v=wxN1T1uxQ2g"
+            "url": "https://www.youtube.com/watch?v=HMUDVMiITOU"
           }
         ]
       }
@@ -10362,8 +10385,8 @@
       },
       {
         "type": "video",
-        "youtubeId": "pdZQ98mWeto",
-        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1780077933/image_qjvu5k.png"
+        "youtubeId": "zXLZvsSmBIs",
+        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796826151/Screenshot_2026-12-09_at_9.22.15_AM_d9ddzh.png"
       }
     ],
     "url": "https://en.wikipedia.org/wiki/Fumito_Ueda",
