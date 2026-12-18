@@ -4195,6 +4195,83 @@
     ]
   },
   {
+    "id": "heather-hazzan",
+    "related": [
+      "tim-walker",
+      "richard-avedon",
+      "dewey-nicks"
+    ],
+    "name": "Heather Hazzan",
+    "added": "2026-12-18",
+    "discipline": "Photographer",
+    "style": "Beauty / Fashion",
+    "born": "1989",
+    "nationality": "American",
+    "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610121/Florence---Andrew---Shot-1B---20---A-Crop_rd9k8u.jpg",
+    "heroImagePosition": "center 44%",
+    "galleryMedia": [
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610121/Q690_HHA_HAWKES-Look-1A---36_R2_rk6qve.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610121/Billie-polaroid---7_kjzs4m.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610123/Anne---Shot-4---Nina-Ricci---11---Final_gmwoqc.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610123/Theme-1---Prom-Committee---51---86896_HHA_LOFFICIELCliques_004_03_FINAL_fqlsok.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610120/Grace-Burns---Look-8---17---Handprint---Final_zkrdup.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610122/Gracie-Abrams---Look-5---19-FINAL_ucnkrr.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610122/Look-3---1-HP-44831_HHA_SelmaBlairSelf_008_01_V3_RGB-2_on71ft.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610121/Rupert-Grint---Look-1---25---8x5.5_vls2xz.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610121/Sasha_-_Shot_9_-_Dior_-_5_stsyf3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610122/Pamela-Anderson-x-HH---Look-1---52-2_kpuglk.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797610120/Shot-8---Steals---Lip---Angeer---32-54021_HHA_AllureBestofBeauty_022_16-2---4x5-crop_xolssl.jpg"
+      }
+    ],
+    "url": "https://heatherhazzan.com/",
+    "bio": "Heather Hazzan is a New York photographer who never studied photography: she modeled first, straight-size and then plus-size, and learned the other side of the lens by assisting at Ford, photographing plus-size models. Her portraits favor the face over the outfit: tight crops, profiles, closed eyes, a subject caught mid-thought instead of performing. Color work runs film-toned and grainy, black and white turns up in fashion pages as readily as in portraits, and she will drop a lone figure into a vast dark frame when a close-up would say less. Editorial for Rolling Stone, W Magazine and The New York Times sits alongside advertising for Levi's and Abercrombie & Fitch.",
+    "traits": [
+      "Faces cropped tight, often in profile or with eyes closed",
+      "Film-toned color with visible grain and muted, chalky palettes",
+      "Black and white used for fashion and portraits alike",
+      "Small figures set against large dark or empty space",
+      "Subjects caught mid-thought, eyes down or turned from the lens"
+    ],
+    "works": [
+      {
+        "title": "Yellowjackets (2026)",
+        "desc": "Key art for the fourth and final season of the Paramount+ series, made in collaboration with Grayson Kohs."
+      }
+    ]
+  },
+  {
     "id": "amy-hennig",
     "related": [
       "steven-spielberg",
