@@ -8400,13 +8400,41 @@
         "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1789397966/WMDKV4PV_sbstve.jpg"
       },
       {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797603155/Send_Help_ZGTBYF7D_gyzh0u.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797603143/Ant-Man_and_the_Wasp_Quantumania_O0RJYYAJ_oamjkc.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1789398211/37Q04VZE_o7zpvj.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1789397966/MNXUR78P_gwsh8v.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1789397966/GK5BW8GQ_ak1reo.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797603141/Alita_Battle_Angel_IFMEA5RR_hj6isx.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797603142/Men_in_Black_3_DNVO7ELS_z16805.jpg"
+      },
+      {
         "type": "video",
-        "youtubeId": "CA5vsCnLm34",
-        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1789398676/Screenshot_2026-09-14_at_11.11.01_zmfbbb.png"
+        "youtubeId": "R4wiXj9NmEE",
+        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1797603569/Screenshot_2026-12-18_at_9.19.17_AM_xwbucg.png"
       }
     ],
     "url": "https://en.wikipedia.org/wiki/Bill_Pope",
-    "bio": "Bill Pope spent the 1980s photographing music videos for MTV before Sam Raimi pulled him into features with Darkman and Army of Darkness, and the partnership never really ended. The Wachowskis hired him next, and across The Matrix and its two sequels he built the photographic language for a movie that reinvented what an action frame could look like, greenish digital dread giving way to real bullets and real glass. He kept working with Raimi through Spider-Man 2, proving a comic book blockbuster could carry the same tactile menace as a horror picture. Then he swung hard into Edgar Wright's corner, shooting Scott Pilgrim vs. the World's arcade-bright chaos, a genre that shares nothing with The Matrix except his eye behind it. Four decades in, the throughline was never the subject matter, it's a camera that treats spectacle as something to be felt physically, not just watched.",
+    "bio": "Bill Pope spent the 1980s photographing music videos for MTV before Sam Raimi pulled him into features with Darkman and Army of Darkness, and the partnership never really ended. The Wachowskis hired him next, and across The Matrix and its two sequels he built the photographic language for a movie that reinvented what an action frame could look like, greenish digital dread giving way to real bullets and real glass. He kept working with Raimi through Spider-Man 2, then swung hard into Edgar Wright's corner for Scott Pilgrim vs. the World's arcade-bright chaos, a genre that shares nothing with The Matrix except his eye behind it. The decades since stretched that toolkit across Alita: Battle Angel's motion-captured heroine and the Marvel scale of Shang-Chi and Quantumania, keeping a physical, lived-in feel under all the pixels. Send Help put him back at Raimi's side in 2026, proof the throughline never moved: a camera that treats spectacle as something to be felt, not just watched.",
     "traits": [
       "Bullet time and hyperkinetic action rendered as physical sensation, not a visual trick.",
       "A green digital palette invented for The Matrix that became shorthand for an entire genre of imitators.",
@@ -8430,13 +8458,6 @@
         ]
       },
       {
-        "title": "The Matrix Revolutions (2003)",
-        "desc": "The Zion battle and the final Neo and Smith collision close the trilogy in driving rain and real machinery, not just render farms.",
-        "links": [
-          { "type": "watch", "url": "https://www.justwatch.com/us/movie/the-matrix-revolutions" }
-        ]
-      },
-      {
         "title": "Spider-Man 2 (2004)",
         "desc": "The elevated train fight against Doctor Octopus, a set piece that still plays like practical stunt work even at full CG scale.",
         "links": [
@@ -8449,9 +8470,16 @@
         "links": [
           { "type": "watch", "url": "https://www.justwatch.com/us/movie/scott-pilgrim-vs-the-world" }
         ]
+      },
+      {
+        "title": "Send Help (2026)",
+        "desc": "Sam Raimi's island survival thriller, two mismatched coworkers stranded after a plane crash, with Pope back behind Raimi's camera for the first time in nearly two decades.",
+        "links": [
+          { "type": "watch", "url": "https://www.justwatch.com/us/movie/send-help" }
+        ]
       }
     ],
-    "alsoWorkedOn": ["Army of Darkness (1992)", "Fire in the Sky (1993)", "Clueless (1995)", "Bound (1996)", "Gridlock'd (1997)", "Zero Effect (1998)", "Freaks and Geeks (1999)", "Bedazzled (2000)", "Team America: World Police (2004)", "Fur: An Imaginary Portrait of Diane Arbus (2006)", "Spider-Man 3 (2007)", "Men in Black 3 (2012)", "The World's End (2013)", "The Jungle Book (2016)", "Baby Driver (2017)"]
+    "alsoWorkedOn": ["Army of Darkness (1992)", "Fire in the Sky (1993)", "Clueless (1995)", "Bound (1996)", "Gridlock'd (1997)", "Zero Effect (1998)", "Freaks and Geeks (1999)", "Bedazzled (2000)", "The Matrix Revolutions (2003)", "Team America: World Police (2004)", "Fur: An Imaginary Portrait of Diane Arbus (2006)", "Spider-Man 3 (2007)", "Men in Black 3 (2012)", "The World's End (2013)", "The Jungle Book (2016)", "Baby Driver (2017)", "Alita: Battle Angel (2019)", "Shang-Chi and the Legend of the Ten Rings (2021)", "Ant-Man and the Wasp: Quantumania (2023)"]
   },
   {
     "id": "tom-poole",
