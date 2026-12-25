@@ -10846,6 +10846,7 @@
     "born": "1975",
     "nationality": "New Zealander",
     "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217566/Boy_FEJTN9UD_mtiujh.jpg",
+    "coverImagePosition": "90% center",
     "galleryMedia": [
       {
         "type": "image",
