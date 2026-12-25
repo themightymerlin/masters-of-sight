@@ -10887,7 +10887,11 @@
       {
         "type": "video",
         "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798218199/Screenshot_2026-12-25_at_12.02.52_PM_tyn5ti.png",
-        "youtubeId": "tL4McUzXfFI"
+        "youtubeId": "tL4McUzXfFI",
+        "moreVideos": [
+          { "youtubeId": "ue80QwXMRHg" },
+          { "youtubeId": "Go8nTmfrQd8" }
+        ]
       }
     ],
     "bio": "Taika Waititi directs comedies that keep a straight face right up until they break your heart. His frames favor wide, deadpan compositions and sun-bleached, saturated color, with the joke staged in the background of the shot instead of the foreground. He came up through New Zealand shorts and stand-up, and the loose, improvised rhythm of that world never left his dialogue. He carried the same handmade sensibility into Marvel's biggest budgets, turning Thor into a neon comedy of gods who cannot stop talking. Every film he makes is funny and tender at once, and he trusts the audience to feel both.",
