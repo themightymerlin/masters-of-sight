@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/profile.css?v=1798219770705">
+<link rel="stylesheet" href="/assets/profile.css?v=1798221206896">
 
 <script type="module">
   import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm'
@@ -382,18 +382,20 @@ window.cld = window.cld || function cld(url, w) { return typeof url === 'string'
         
       
         
-        <div class="video-bookend" onclick="openVideoLightbox('9l-ViOOFH-s', '')">
-          <div class="video-bookend-thumb">
-            <img src="https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1785765303/Screenshot_2026-08-03_at_09.54.39_xn1xxm.png" alt="Francis Ford Coppola video" loading="lazy" onerror="this.src='https://img.youtube.com/vi/9l-ViOOFH-s/hqdefault.jpg'">
-            <div class="video-bookend-overlay">
-              <div class="video-bookend-play">
-                <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 5v14l11-7z"/>
-                </svg>
+        
+        <div class="video-multi" data-name="Francis Ford Coppola">
+          <div class="video-bookend video-multi-main" data-video-main data-yt="9l-ViOOFH-s" data-vimeo="">
+            <div class="video-bookend-thumb">
+              <img src="https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1785765303/Screenshot_2026-08-03_at_09.54.39_xn1xxm.png" alt="Francis Ford Coppola video" loading="lazy" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/9l-ViOOFH-s/hqdefault.jpg'">
+              <div class="video-bookend-overlay">
+                <div class="video-bookend-play">
+                  <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                
               </div>
-              
             </div>
           </div>
+          
         </div>
         
       
@@ -1387,6 +1389,38 @@ window.cld = window.cld || function cld(url, w) { return typeof url === 'string'
   };
 
   window.addEventListener('scroll', handleScroll, { passive: true });
+})();
+</script>
+
+<script>
+(function () {
+  function embed(yt, vimeo) {
+    return vimeo
+      ? '<iframe src="https://player.vimeo.com/video/' + vimeo + '?autoplay=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen frameborder="0"></iframe>'
+      : '<iframe src="https://www.youtube.com/embed/' + yt + '?autoplay=1&rel=0" allow="autoplay; fullscreen" allowfullscreen frameborder="0"></iframe>';
+  }
+  document.querySelectorAll('.video-multi').forEach(function (box) {
+    var main = box.querySelector('[data-video-main]');
+    var thumbs = box.querySelectorAll('.video-multi-thumb');
+    function load(yt, vimeo) {
+      // one live player at a time, loaded only on click
+      main.classList.add('is-playing');
+      main.querySelector('.video-bookend-thumb').innerHTML = embed(yt, vimeo);
+    }
+    main.addEventListener('click', function () {
+      if (main.classList.contains('is-playing')) return;
+      var active = box.querySelector('.video-multi-thumb.is-active');
+      if (active) load(active.dataset.yt, active.dataset.vimeo);
+      else load(main.dataset.yt, main.dataset.vimeo);
+    });
+    thumbs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        thumbs.forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        load(btn.dataset.yt, btn.dataset.vimeo);
+      });
+    });
+  });
 })();
 </script>
 
