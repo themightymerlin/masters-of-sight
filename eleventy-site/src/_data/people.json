@@ -10833,6 +10833,135 @@
     "alsoWorkedOn": ["Bound (1996)", "Speed Racer (2008)", "Antony and the Johnsons: Epilepsy Is Dancing (2009)", "Cloud Atlas (2012)", "Jupiter Ascending (2015)", "Sense8 (2015)", "Sense8: Creating the World (2015)", "The Matrix Resurrections (2021)"]
   },
   {
+    "id": "taika-waititi",
+    "related": [
+      "wes-anderson",
+      "peter-jackson",
+      "the-daniels"
+    ],
+    "name": "Taika Waititi",
+    "added": "2026-12-25",
+    "discipline": "Director",
+    "style": "Irreverent / Tender",
+    "born": "1975",
+    "nationality": "New Zealander",
+    "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217566/Boy_FEJTN9UD_mtiujh.jpg",
+    "galleryMedia": [
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217568/Thor_Love_and_Thunder_E7KGWU5D_xunfgn.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217568/Jojo_Rabbit_6QTK38SB_dmb2hk.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217568/Thor_Ragnarok_IFLA7L9L_os1g2n.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217567/Hunt_for_the_Wilderpeople_2G7UJGUN_by9jgz.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217566/Eagle_vs_Shark_PUSUMKV7_hwcmxu.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217874/MV5BYjNiZDRlODQtMTczZS00Njg0LWE3OWUtZDc2ZDgxYTJlNGY1XkEyXkFqcGc._V1_FMjpg_UX1280__ovhjrs.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217566/MV5BMWVkNzcyN2ItYjM2Ny00ZDVlLThiNzktMTllY2ZhNTk5NWM2XkEyXkFqcGc._V1_FMjpg_UX1800__dbo2gw.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798217566/MV5BY2U1MTNlOTYtM2ZjNS00NDFiLTllNDItOTViOGQxMmQ1NjEyXkEyXkFqcGc._V1_FMjpg_UX2160__f33jiy.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798218746/MV5BZDI0MTA3NzMtODkzZC00NjRmLWJmMmMtOGMzZDYzZmFjZGYwXkEyXkFqcGc._V1_FMjpg_UX2160__wk4i0f.jpg"
+      },
+      {
+        "type": "video",
+        "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798218199/Screenshot_2026-12-25_at_12.02.52_PM_tyn5ti.png",
+        "youtubeId": "tL4McUzXfFI"
+      }
+    ],
+    "bio": "Taika Waititi directs comedies that keep a straight face right up until they break your heart. His frames favor wide, deadpan compositions and sun-bleached, saturated color, with the joke staged in the background of the shot instead of the foreground. He came up through New Zealand shorts and stand-up, and the loose, improvised rhythm of that world never left his dialogue. He carried the same handmade sensibility into Marvel's biggest budgets, turning Thor into a neon comedy of gods who cannot stop talking. Every film he makes is funny and tender at once, and he trusts the audience to feel both.",
+    "traits": [
+      "Wide, deadpan compositions where the real joke sits in the background of the frame.",
+      "Children and outcasts as protagonists, filmed at their own eye level.",
+      "Saturated, sun-bleached palettes that keep sad scenes looking cheerful.",
+      "Dialogue that sounds improvised, delivered flat and fast.",
+      "Sudden tonal drops from gag to grief inside a single scene."
+    ],
+    "url": "https://en.wikipedia.org/wiki/Taika_Waititi",
+    "works": [
+      {
+        "title": "Hunt for the Wilderpeople (2016)",
+        "desc": "Ricky Baker, a self-declared gangster with a haiku habit, runs from child welfare through the New Zealand bush.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"
+          }
+        ]
+      },
+      {
+        "title": "Jojo Rabbit (2019)",
+        "desc": "A Hitler Youth boy's imaginary best friend is Hitler himself, played by Waititi in pastel, storybook sets. The laughs stop on a pair of small shoes.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/jojo-rabbit"
+          }
+        ]
+      },
+      {
+        "title": "Thor: Ragnarok (2017)",
+        "desc": "A Led Zeppelin needle-drop, a gladiator planet, and Korg, a gentle rock monster voiced by Waititi himself.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/thor-ragnarok"
+          }
+        ]
+      },
+      {
+        "title": "Boy (2010)",
+        "desc": "A boy on the East Cape in 1984 builds a hero out of an absent father who turns up as a small-time crook.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/boy"
+          }
+        ]
+      },
+      {
+        "title": "Thor: Love and Thunder (2022)",
+        "desc": "A neon rainbow bridge, then a black-and-white Shadow Realm where only the lightning keeps its color.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/thor-love-and-thunder"
+          }
+        ]
+      }
+    ],
+    "alsoWorkedOn": [
+      "Two Cars, One Night (2003)",
+      "Tama Tū (2005)",
+      "Eagle vs Shark (2007)",
+      "What We Do in the Shadows (2014)",
+      "Next Goal Wins (2023)",
+      "The Boy & The Octopus (2024)",
+      "Best Christmas Ever (2025)",
+      "Klara and the Sun (2026)"
+    ]
+  },
+  {
     "id": "tim-walker",
     "related": [
       "guy-bourdin",
