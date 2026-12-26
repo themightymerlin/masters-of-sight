@@ -76,11 +76,12 @@ eleventyComputed:
     <div id="p-video-bookend">
       {% for item in person.galleryMedia %}
         {% if item.type == "video" %}
-        {% set vids = [item].concat(item.moreVideos or []) %}
+        {# strip holds at most five videos: the main one plus up to four extras #}
+        {% set vids = [item].concat((item.moreVideos or []).slice(0, 4)) %}
         <div class="video-multi" data-name="{{ person.name }}">
           <div class="video-bookend video-multi-main" data-video-main data-yt="{{ item.youtubeId }}" data-vimeo="{{ item.vimeoId }}">
             <div class="video-bookend-thumb">
-              <img src="{{ item.thumb or ('https://img.youtube.com/vi/' + item.youtubeId + '/hqdefault.jpg') }}" alt="{{ item.caption or (person.name + ' video') }}" loading="lazy"{% if item.youtubeId %} onerror="this.onerror=null;this.src='https://img.youtube.com/vi/{{ item.youtubeId }}/hqdefault.jpg'"{% endif %}>
+              <img src="{{ item.thumb or ('https://img.youtube.com/vi/' + item.youtubeId + '/maxresdefault.jpg') }}" alt="{{ item.caption or (person.name + ' video') }}" loading="lazy"{% if item.youtubeId %} onerror="this.onerror=null;this.src='https://img.youtube.com/vi/{{ item.youtubeId }}/hqdefault.jpg'"{% endif %}>
               <div class="video-bookend-overlay">
                 <div class="video-bookend-play">
                   <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
@@ -92,8 +93,8 @@ eleventyComputed:
           {% if vids.length > 1 %}
           <div class="video-multi-strip">
             {% for v in vids %}
-            {# main video keeps the supplied keyframe; extra videos use YouTube's own thumbnail from the ID #}
-            {% if loop.first %}{% set stripThumb = v.thumb or ('https://img.youtube.com/vi/' + v.youtubeId + '/mqdefault.jpg') %}
+            {# YouTube's own thumbnail is the default; a supplied thumb (key image) is used only when Benny calls one out #}
+            {% if loop.first and v.thumb %}{% set stripThumb = v.thumb %}
             {% elif v.youtubeId %}{% set stripThumb = 'https://img.youtube.com/vi/' + v.youtubeId + '/mqdefault.jpg' %}
             {% else %}{% set stripThumb = v.thumb %}{% endif %}
             <button type="button" class="video-multi-thumb{% if loop.first %} is-active{% endif %}" data-yt="{{ v.youtubeId }}" data-vimeo="{{ v.vimeoId }}" aria-label="{{ v.title or ('Video ' + loop.index) }}">
