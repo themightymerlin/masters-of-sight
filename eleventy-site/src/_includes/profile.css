@@ -1045,8 +1045,8 @@
   .video-multi-strip::-webkit-scrollbar { display: none; }
   .video-multi-thumb {
     position: relative;
-    flex: 0 0 calc((100% - 6px) / 3);
-    max-width: 200px;
+    /* fixed five-slot width: 4 or 5 thumbs sit the same size, never stretch to fill */
+    flex: 0 0 calc((100% - 12px) / 5);
     aspect-ratio: 16 / 9;
     padding: 0;
     border: 1px solid transparent;
