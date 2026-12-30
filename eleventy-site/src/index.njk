@@ -226,6 +226,7 @@ homepageCss: true
   function displayDiscipline(d, entityType) {
     if (Array.isArray(d)) return d.map(function (x) { return displayDiscipline(x, entityType); }).join(' / ');
     if (entityType === 'duo' && d === 'Director') return 'Directors';
+    if (entityType === 'duo' && d === 'Photographer') return 'Photographers';
     return d === 'Dream Makers' ? 'Dream Maker' : d;
   }
 
@@ -650,6 +651,7 @@ homepageCss: true
   function displayDiscipline(d, entityType) {
     if (Array.isArray(d)) return d.map(function (x) { return displayDiscipline(x, entityType); }).join(' / ');
     if (entityType === 'duo' && d === 'Director') return 'Directors';
+    if (entityType === 'duo' && d === 'Photographer') return 'Photographers';
     return d === 'Dream Makers' ? 'Dream Maker' : d;
   }
 
