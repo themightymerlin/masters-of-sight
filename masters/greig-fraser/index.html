@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/profile.css?v=1798293154339">
+<link rel="stylesheet" href="/assets/profile.css?v=1798673906113">
 
 <script type="module">
   import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm'
@@ -792,7 +792,11 @@ window.cld = window.cld || function cld(url, w) { return typeof url === 'string'
       
         
       
+        
+      
     
+      
+        
       
         
       
@@ -1360,6 +1364,8 @@ window.cld = window.cld || function cld(url, w) { return typeof url === 'string'
       
         
       
+        
+      
     
   </div>
 </div>
@@ -1611,6 +1617,7 @@ window.lightboxNav = function (dir) {
   function displayDisciplineJS(d, entityType) {
     if (Array.isArray(d)) return d.map(function (x) { return displayDisciplineJS(x, entityType); }).join(' / ');
     if (entityType === 'duo' && d === 'Director') return 'Directors';
+    if (entityType === 'duo' && d === 'Photographer') return 'Photographers';
     return d === 'Dream Makers' ? 'Dream Maker' : d;
   }
 
