@@ -16,6 +16,7 @@ module.exports = function (eleventyConfig) {
       return d.map((x) => displayDiscipline(x, entityType)).join(" / ");
     }
     if (entityType === "duo" && d === "Director") return "Directors";
+    if (entityType === "duo" && d === "Photographer") return "Photographers";
     return d === "Dream Makers" ? "Dream Maker" : d;
   });
 

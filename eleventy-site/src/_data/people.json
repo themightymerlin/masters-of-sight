@@ -8028,6 +8028,91 @@
     ]
   },
   {
+    "id": "jada-and-david",
+    "related": [
+      "tim-walker",
+      "david-lachapelle",
+      "gregory-crewdson"
+    ],
+    "name": "Jada and David",
+    "added": "2026-12-30",
+    "discipline": "Photographer",
+    "entityType": "duo",
+    "style": "Conceptual / Color",
+    "born": "2013",
+    "nationality": "American",
+    "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671391/_44_kr7zjn.jpg",
+    "galleryMedia": [
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671390/_42_y0pknr.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671387/_3_jaaaib.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671388/_16_fylo5l.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671388/_33_uvnssd.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671388/_4_k3zimm.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671388/_19_flopyv.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671388/_10_usgodw.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671388/_35_mebdxj.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671389/_9_jpzhiz.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671390/_1_ek0fqz.jpg"
+      },
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798671389/_45_dvzysn.jpg"
+      }
+    ],
+    "url": "https://www.jadaanddavid.com/page/home",
+    "bio": "Jada and David Parrish shot more than 250 weddings and elopements before 2020 emptied their calendar and pushed them into a studio, where they started building sets instead of booking couples. In 2021 they held themselves to a hundred sets and a hundred shoots in a single year, each one built, painted, styled, lit and photographed in one day, and the grind turned a wedding business into an artistic voice. What came out blends photography, set design and sculpture, with hand-painted architecture, custom wardrobe and saturated pops of color doing the work a location usually would. David drives the lighting and Jada the posing, and the split shows in pictures that feel controlled and playful at once. Now working from Los Angeles, they build the world first and shoot it second.",
+    "traits": [
+      "Hand-built, hand-painted sets made for each shoot instead of found locations",
+      "Saturated pops of color set against calmer fields of paint",
+      "Mixed media and sculptural props woven into the frame",
+      "Wardrobe styled to echo the palette and storyline of the set",
+      "Crisp, controlled lighting with posing that reads staged and playful"
+    ],
+    "works": [
+      {
+        "title": "The 100 Set Project (2021)",
+        "desc": "One hundred sets and one hundred shoots in a single calendar year, each built, painted, styled, lit and photographed in one day."
+      },
+      {
+        "title": "Purple Tights Body Sculptures (2021)",
+        "desc": "Shoot number three of the project, made with We Love Colors, turning bodies in purple tights into sculpture."
+      },
+      {
+        "title": "Laundry Day Ethereal Photoshoot (2022)",
+        "desc": "A lighting-led studio shoot that stages an everyday chore as something soft and weightless."
+      }
+    ]
+  },
+  {
     "id": "nigel-parry",
     "related": [
       "jordan-peele",

@@ -226,6 +226,7 @@ homepageCss: true
   function displayDiscipline(d, entityType) {
     if (Array.isArray(d)) return d.map(function (x) { return displayDiscipline(x, entityType); }).join(' / ');
     if (entityType === 'duo' && d === 'Director') return 'Directors';
+    if (entityType === 'duo' && d === 'Photographer') return 'Photographers';
     return d === 'Dream Makers' ? 'Dream Maker' : d;
   }
 
@@ -650,6 +651,7 @@ homepageCss: true
   function displayDiscipline(d, entityType) {
     if (Array.isArray(d)) return d.map(function (x) { return displayDiscipline(x, entityType); }).join(' / ');
     if (entityType === 'duo' && d === 'Director') return 'Directors';
+    if (entityType === 'duo' && d === 'Photographer') return 'Photographers';
     return d === 'Dream Makers' ? 'Dream Maker' : d;
   }
 
@@ -908,7 +910,7 @@ homepageCss: true
       html +=
         '<div class="kg-result-master">' +
           '<a class="kg-result-name" href="' + window.SITE_BASE_URL + 'masters/' + m.person.id + '/">' + escapeHtml(m.person.name) + '</a>' +
-          '<p class="kg-result-discipline">' + escapeHtml(displayDiscipline(m.person.discipline)) + '</p>' +
+          '<p class="kg-result-discipline">' + escapeHtml(displayDiscipline(m.person.discipline, m.person.entityType)) + '</p>' +
           descLine +
         '</div>';
     });
@@ -971,7 +973,7 @@ homepageCss: true
       html +=
         '<div class="kg-result-master">' +
           '<a class="kg-result-name" href="' + window.SITE_BASE_URL + 'masters/' + p.id + '/">' + escapeHtml(p.name) + '</a>' +
-          '<p class="kg-result-discipline">' + escapeHtml(displayDiscipline(p.discipline)) + '</p>' +
+          '<p class="kg-result-discipline">' + escapeHtml(displayDiscipline(p.discipline, p.entityType)) + '</p>' +
           '<p class="kg-result-desc">' + escapeHtml(firstSentence(p.bio)) + '</p>' +
         '</div>';
     });

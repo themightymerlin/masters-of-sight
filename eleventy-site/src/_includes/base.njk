@@ -372,6 +372,7 @@ window.cld = window.cld || function cld(url, w) { return typeof url === 'string'
   function displayDisciplineJS(d, entityType) {
     if (Array.isArray(d)) return d.map(function (x) { return displayDisciplineJS(x, entityType); }).join(' / ');
     if (entityType === 'duo' && d === 'Director') return 'Directors';
+    if (entityType === 'duo' && d === 'Photographer') return 'Photographers';
     return d === 'Dream Makers' ? 'Dream Maker' : d;
   }
 
