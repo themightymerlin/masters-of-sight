@@ -2723,8 +2723,13 @@
     "style": "Folkloric / Tactile",
     "born": "1983",
     "nationality": "American",
-    "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417472/Nosferatu_vrkuwj.jpg",
+    "coverImage": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798673302/MV5BYjRiNGYzNzYtNzQ1ZC00ZjFmLWI2YTUtNjYyYjNhOWJmMzA1XkEyXkFqcGc._V1_FMjpg_UX2160__ft1t0j.jpg",
     "galleryMedia": [
+      {
+        "type": "image",
+        "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417472/Nosferatu_vrkuwj.jpg",
+        "caption": ""
+      },
       {
         "type": "image",
         "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1796417473/The_Northman-2_h2veri.jpg",
@@ -2814,6 +2819,16 @@
           {
             "type": "watch",
             "url": "https://www.justwatch.com/us/movie/nosferatu-2023"
+          }
+        ]
+      },
+      {
+        "title": "Werwulf (2026)",
+        "desc": "A 13th century English werewolf nightmare, rooted in medieval folklore and played in the same unglamorous mud and firelight as the rest of his work.",
+        "links": [
+          {
+            "type": "watch",
+            "url": "https://www.justwatch.com/us/movie/werwulf"
           }
         ]
       }
