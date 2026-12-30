@@ -9140,11 +9140,12 @@
     "galleryMedia": [
       { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793763961/5WMKVD6L_ohurlw.jpg", "caption": "" },
       { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793763961/7JNXVU73_x2pcwx.jpg", "caption": "" },
+      { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1798672269/MV5BYTUyZDM4ZGMtZjMwZS00MWY2LTk5YTYtZGEzOGJlZGUzMTllXkEyXkFqcGc._V1_FMjpg_UX1920__hvlmou.jpg", "caption": "" },
       { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793763961/EKF4GAUH_pei8ol.jpg", "caption": "" },
       { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793763962/OLYZDTK0_jvxgts.jpg", "caption": "" },
       { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793763962/EM5FHU52_zgog0a.jpg", "caption": "" },
       { "type": "image", "src": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793764692/MV5BYmZlNTM3ZTEtNmVkNS00NWI5LTkwYmYtMmZlOGEyZGRmYjMwXkEyXkFqcGc_bepvyh.png", "caption": "" },
-      { "type": "video", "youtubeId": "TcMBFSGVi1c", "thumb": "https://res.cloudinary.com/dx8kswwgb/image/upload/f_auto,q_auto/v1793763963/Screenshot_2026-11-03_at_10.22.59_PM_yxdngr.png", "caption": "" }
+      { "type": "video", "youtubeId": "TcMBFSGVi1c", "caption": "", "moreVideos": [{ "youtubeId": "7SlILk2WMTI" }, { "youtubeId": "6ZfuNTqbHE8" }, { "youtubeId": "43NWzay3W4s" }, { "youtubeId": "H5bH6O0bErk" }] }
     ],
     "url": "https://en.wikipedia.org/wiki/Russo_brothers",
     "bio": "Anthony and Joe Russo came up in Cleveland, debuted with the 1997 indie Pieces, and developed a talent for staging chaos that got them hired to direct Arrested Development and then Community, where a paintball two-parter turned a network sitcom into a full-scale action homage. Marvel handed them that instinct at blockbuster scale: The Winter Soldier traded cosmic gloss for 1970s paranoia-thriller grammar and a handheld elevator brawl, then Civil War fit a dozen powers into one daylight airport and kept every face readable. Infinity War and Endgame closed a decade of shared-universe storytelling across two films, giving the villain the protagonist's arc and the audience a snap they still argue about. Through their own studio AGBO they have kept swinging outside the franchise, from Cherry's chaptered portrait of addiction to the globe-hopping The Gray Man.",
@@ -9163,6 +9164,7 @@
       { "title": "Cherry (2021)", "desc": "Tom Holland as a veteran sliding into addiction, told in chapters, with the visual style mutating from boot camp to bank robbery to withdrawal.", "links": [{ "type": "watch", "url": "https://www.justwatch.com/us/movie/cherry-2021" }] }
     ],
     "alsoWorkedOn": [
+      "Avengers: Doomsday (2026)",
       "The Electric State (2025)",
       "The Gray Man (2022)",
       "Community (2009)",
